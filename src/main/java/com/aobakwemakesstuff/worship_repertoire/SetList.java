@@ -11,7 +11,7 @@ import jakarta.persistence.ManyToOne;
 
 @Entity
 public class SetList {
-    
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -61,5 +61,4 @@ public class SetList {
         this.serviceDate = serviceDate;
     }
 
-    
 }

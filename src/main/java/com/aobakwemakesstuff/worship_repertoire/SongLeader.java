@@ -35,5 +35,4 @@ public class SongLeader {
         this.name = name;
     }
 
-    
 }

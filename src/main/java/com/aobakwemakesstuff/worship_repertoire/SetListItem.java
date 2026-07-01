@@ -33,5 +33,51 @@ public class SetListItem {
     public SetListItem() {
     }
 
-    
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public SetList getSetList() {
+        return setList;
+    }
+
+    public void setSetList(SetList setList) {
+        this.setList = setList;
+    }
+
+    public Song getSong() {
+        return song;
+    }
+
+    public void setSong(Song song) {
+        this.song = song;
+    }
+
+    public SongLeader getSongLeader() {
+        return songLeader;
+    }
+
+    public void setSongLeader(SongLeader songLeader) {
+        this.songLeader = songLeader;
+    }
+
+    public String getKeyUsed() {
+        return keyUsed;
+    }
+
+    public void setKeyUsed(String keyUsed) {
+        this.keyUsed = keyUsed;
+    }
+
+    public Integer getOrderPosition() {
+        return orderPosition;
+    }
+
+    public void setOrderPosition(Integer orderPosition) {
+        this.orderPosition = orderPosition;
+    }
 }

@@ -30,7 +30,6 @@ public class Song {
     @Enumerated(EnumType.STRING)
     private SongPlacement placement;
 
-    
     public Song() {
     }
 
@@ -90,5 +89,4 @@ public class Song {
         this.placement = placement;
     }
 
-    
 }
